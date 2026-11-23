@@ -1,0 +1,252 @@
+station_id,station_name,municipality,routes,nearest_bluebikes,bluebikes_mi,no_bluebikes_nearby,on_road_mi,off_road_mi,bike_fac_mi,walk_bike_pct,latitude,longitude
+place-unsqu,Union Square,Somerville,Green Line D,Union Square Station,0.02,False,135.0,80.5,215.5,92.24,42.377359,-71.094761
+place-cntsq,Central,Cambridge,Red Line,Central Square at Mass Ave / Essex St,0.05,False,136.7,78.4,215.1,74.22,42.365486,-71.103802
+place-esomr,East Somerville,Somerville,Green Line E,Innerbelt at East Somerville Station,0.11,True,130.3,78.0,208.3,97.06,42.379467,-71.086625
+place-knncl,Kendall/MIT,Cambridge,Red Line,Kendall T,0.06,False,133.3,73.4,206.70000000000002,89.85,42.3624908,-71.0861765
+place-lech,Lechmere,Cambridge,Green Line D; Green Line E,Cambridge Crossing at North First Street,0.04,False,127.0,76.2,203.2,75.59,42.371572,-71.076584
+place-kencl,Kenmore,Boston,Green Line B; Green Line C; Green Line D,Kenmore Square - 660 Beacon St,0.04,False,136.5,64.8,201.3,60.06,42.348949,-71.095169
+place-harsq,Harvard,Cambridge,Red Line,Harvard Square at Mass Ave/ Dunster,0.02,False,127.2,72.8,200.0,65.26,42.373362,-71.118956
+place-bucen,Boston University Central,Boston,Green Line B,B.U. Central T Stop - 725 Commonwealth Ave,0.08,False,137.5,62.0,199.5,96.09,42.350082,-71.106865
+place-buest,Boston University East,Boston,Green Line B,Commonwealth Ave at Granby St,0.01,False,137.9,61.0,198.9,97.49,42.349735,-71.103889
+place-WML-0025,Lansdowne,Boston,Framingham/Worcester Line,Lansdowne T Stop,0.02,False,137.9,60.8,198.7,,42.347581,-71.099974
+place-bland,Blandford Street,Boston,Green Line B,Silber Way,0.02,False,137.3,61.0,198.3,95.79,42.349293,-71.100258
+place-hymnl,Hynes Convention Center,Boston,Green Line B; Green Line C; Green Line D,Massachusetts Ave at Boylston St.,0.03,False,131.7,66.3,198.0,89.8,42.347888,-71.087903
+place-fenwy,Fenway,Boston,Green Line D,Park Dr at Buswell St,0.14,True,136.6,58.8,195.39999999999998,93.18,42.345403,-71.104213
+place-smary,Saint Mary's Street,Brookline,Green Line C,St Mary's,0.02,False,134.7,58.9,193.6,,42.345974,-71.107353
+place-mfa,Museum of Fine Arts,Boston,Green Line E,Wentworth Institute of Technology - Huntington Ave at Vancouver St,0.04,False,128.8,64.7,193.5,90.12,42.337711,-71.095512
+place-gilmn,Gilman Square,Somerville,Green Line E,Somerville City Hall,0.1,False,118.4,73.1,191.5,95.09,42.387928,-71.096766
+place-coecl,Copley,Boston,Green Line B; Green Line C; Green Line D; Green Line E,Copley Square - Dartmouth St at Boylston St,0.0,False,123.6,67.3,190.89999999999998,66.25,42.349974,-71.077447
+place-chmnl,Charles/MGH,Boston,Red Line,Charles Circle - Charles St at Cambridge St,0.04,False,120.0,70.4,190.4,94.23,42.361166,-71.070628
+place-amory,Amory Street,Boston,Green Line B,Commonwealth Ave at Agganis Way,0.22,True,128.7,61.2,189.89999999999998,99.01,42.350992,-71.114748
+place-nuniv,Northeastern University,Boston,Green Line E,Forsyth St at Huntington Ave,0.1,False,126.4,63.2,189.60000000000002,94.25,42.340401,-71.088806
+place-ccmnl,Community College,Boston,Orange Line,Bunker Hill Community College,0.04,False,117.7,71.7,189.4,89.7,42.373622,-71.069533
+place-prmnl,Prudential,Boston,Green Line E,Prudential Center - 101 Huntington Ave,0.08,False,125.0,64.2,189.2,94.83,42.34557,-71.081696
+place-lngmd,Longwood Medical Area,Boston,Green Line E,Huntington Ave at St. Alphonsus St,0.04,False,127.5,60.7,188.2,98.05,42.33596,-71.100052
+place-longw,Longwood,Brookline,Green Line D,Pilgrim Rd at Brookline Ave,0.27,True,128.9,59.1,188.0,99.76,42.341702,-71.109956
+place-bbsta,Back Bay,Boston,Orange Line; Framingham/Worcester Line; Franklin/Foxboro Line; Needham Line; Providence/Stoughton Line,Back Bay T Stop - Dartmouth St at Stuart St,0.07,False,121.4,66.5,187.9,80.14,42.34735,-71.075727
+place-sull,Sullivan Square,Boston,Orange Line,Sullivan Square,0.1,False,118.2,69.7,187.9,36.32,42.383975,-71.076994
+place-spmnl,Science Park/West End,Boston,Green Line D; Green Line E,Blossom St at Charles St,0.18,True,116.9,70.9,187.8,93.4,42.366664,-71.067666
+place-hwsst,Hawes Street,Brookline,Green Line C,1200 Beacon St,0.19,True,129.7,58.1,187.79999999999998,,42.344906,-71.111145
+place-rugg,Ruggles,Boston,Orange Line; Franklin/Foxboro Line; Needham Line; Providence/Stoughton Line,Ruggles T Stop - Columbus Ave at Melnea Cass Blvd,0.05,False,124.7,62.9,187.6,46.3,42.336377,-71.088961
+place-symcl,Symphony,Boston,Green Line E,Christian Science Plaza - Massachusetts Ave at Westland Ave,0.08,False,123.4,61.5,184.9,89.86,42.342687,-71.085056
+place-kntst,Kent Street,Brookline,Green Line C,1200 Beacon St,0.02,False,126.2,58.5,184.7,99.47,42.344074,-71.114197
+place-babck,Babcock Street,Boston,Green Line B,Commonwealth Ave at Agganis Way,0.05,False,125.1,59.4,184.5,96.34,42.351616,-71.119924
+place-masta,Massachusetts Avenue,Boston,Orange Line,Mass Ave T Stop,0.01,False,121.5,60.9,182.4,75.57,42.341512,-71.083423
+place-armnl,Arlington,Boston,Green Line B; Green Line C; Green Line D; Green Line E,Boylston St at Berkeley St,0.13,True,115.4,65.6,181.0,55.75,42.351902,-71.070893
+place-stpul,Saint Paul Street,Brookline,Green Line C,1200 Beacon St,0.13,True,121.6,57.9,179.5,97.43,42.343327,-71.116997
+place-north,North Station,Boston,Orange Line; Green Line D; Green Line E; Fitchburg Line; Haverhill Line; Lowell Line; Newburyport/Rockport Line,Canal St at Causeway St,0.04,False,108.4,69.6,178.0,43.06,42.365577,-71.06129
+place-brmnl,Brigham Circle,Boston,Green Line E,One Brigham Circle,0.02,False,121.0,56.6,177.6,97.36,42.334229,-71.104609
+place-brico,Packard's Corner,Boston,Green Line B,Commonwealth Ave at Naples Rd,0.06,False,120.6,57.0,177.6,95.18,42.351967,-71.125031
+place-rcmnl,Roxbury Crossing,Boston,Orange Line,Roxbury Crossing T Stop - Columbus Ave at Tremont St,0.02,False,121.0,55.7,176.7,84.91,42.331397,-71.095451
+place-bomnl,Bowdoin,Boston,Blue Line,Government Center - Cambridge St at Court St,0.16,True,107.8,67.4,175.2,96.51,42.361365,-71.062037
+place-fenwd,Fenwood Road,Boston,Green Line E,One Brigham Circle,0.07,False,119.0,55.2,174.2,,42.333706,-71.105728
+place-portr,Porter,Cambridge,Red Line; Fitchburg Line,Porter Square Station,0.03,False,109.8,64.3,174.1,73.54,42.3884,-71.119149
+place-boyls,Boylston,Boston,Green Line B; Green Line C; Green Line D; Green Line E,Boylston T Stop,0.05,False,106.7,66.3,173.0,84.14,42.35302,-71.06459
+place-pktrm,Park Street,Boston,Red Line; Green Line B; Green Line C; Green Line D; Green Line E,Park Street T Stop - Tremont St at Park St,0.02,False,105.8,66.4,172.2,21.17,42.3563946,-71.0624242
+place-haecl,Haymarket,Boston,Orange Line; Green Line D; Green Line E,Boston Public Market - Surface Rd at Sudbury St,0.05,False,105.4,66.8,172.2,63.94,42.363021,-71.05829
+place-cool,Coolidge Corner,Brookline,Green Line C,Pleasant St at Beacon St,0.07,False,115.9,54.6,170.5,89.71,42.342116,-71.121263
+place-mgngl,Magoun Square,Somerville,Green Line E,Community Path at Lowell St,0.09,False,101.6,68.6,170.2,93.57,42.393682,-71.1063879
+place-gover,Government Center,Boston,Blue Line; Green Line B; Green Line C; Green Line D; Green Line E,Tremont St at Court St,0.03,False,103.5,66.4,169.9,23.24,42.359705,-71.059215
+place-tumnl,Tufts Medical Center,Boston,Orange Line,Harrison Ave at Bennet St,0.09,False,103.4,65.6,169.0,88.76,42.349662,-71.063917
+place-chncl,Chinatown,Boston,Orange Line,Chinatown T Stop,0.01,False,103.1,65.7,168.8,92.68,42.352547,-71.062752
+place-dwnxg,Downtown Crossing,Boston,Red Line; Orange Line,Washington St at Temple Pl,0.05,False,103.0,65.6,168.6,44.5,42.355518,-71.060225
+place-mispk,Mission Park,Boston,Green Line E,Huntington Ave at Colburn St,0.07,False,114.6,53.4,168.0,,42.333195,-71.109756
+place-state,State,Boston,Orange Line; Blue Line,Boston City Hall - 28 State St,0.0,False,100.8,65.2,166.0,37.23,42.358978,-71.057598
+place-sumav,Summit Avenue,Brookline,Green Line C,Marion St at Park St,0.11,True,109.5,54.2,163.7,95.68,42.34111,-71.12561
+place-rvrwy,Riverway,Boston,Green Line E,Washington St at Pond Ave,0.08,False,112.6,51.0,163.6,,42.331684,-71.111931
+place-bvmnl,Brookline Village,Brookline,Green Line D,Brookline Village MBTA at Pearl Street,0.03,False,110.0,53.1,163.1,92.42,42.332608,-71.116857
+place-harvd,Harvard Avenue,Boston,Green Line B,Royce Rd at Commonwealth Ave,0.05,False,111.8,51.3,163.1,88.73,42.350243,-71.131355
+place-astao,Assembly,Somerville,Orange Line,Assembly Square T,0.04,False,103.1,59.6,162.7,95.41,42.392811,-71.077257
+place-bckhl,Back of the Hill,Boston,Green Line E,Washington St at Pond Ave,0.16,True,111.5,48.8,160.3,,42.330139,-71.111313
+place-bndhl,Brandon Hall,Brookline,Green Line C,Washington Sq,0.26,True,105.4,53.6,159.0,,42.340023,-71.129082
+place-sstat,South Station,Boston,Red Line; Fairmount Line; Fall River/New Bedford Line; Framingham/Worcester Line; Franklin/Foxboro Line; Greenbush Line; Kingston Line; Needham Line; Providence/Stoughton Line,Surface Rd at Summer St,0.08,False,95.2,62.4,157.6,47.31,42.352271,-71.055242
+place-hsmnl,Heath Street,Boston,Green Line E,S Huntington at Heath St,0.06,False,110.4,46.5,156.9,91.04,42.328316,-71.110252
+place-aqucl,Aquarium,Boston,Blue Line,Aquarium T Stop - 200 Atlantic Ave,0.01,False,92.8,63.1,155.9,90.75,42.359784,-71.051652
+place-fbkst,Fairbanks Street,Brookline,Green Line C,Washington Sq,0.16,True,102.9,52.7,155.60000000000002,,42.339725,-71.131073
+place-WML-0035,Boston Landing,Boston,Framingham/Worcester Line,Boston Landing,0.1,False,103.5,52.0,155.5,,42.357293,-71.139883
+place-grigg,Griggs Street,Boston,Green Line B,Walbridge St at Commonwealth Ave,0.1,False,104.5,50.0,154.5,95.02,42.348545,-71.134949
+place-DB-2265,Newmarket,Boston,Fairmount Line; Franklin/Foxboro Line,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,0.07,False,92.9,60.2,153.10000000000002,87.3,42.327415,-71.065674
+place-jaksn,Jackson Square,Boston,Orange Line,Jackson Square T Stop,0.03,False,106.8,45.5,152.3,64.27,42.323132,-71.099592
+place-balsq,Ball Square,Medford,Green Line E,Ball Sq,0.04,False,96.4,55.2,151.60000000000002,91.81,42.399889,-71.111003
+place-brdwy,Broadway,Boston,Red Line,Broadway T Stop,0.06,False,90.7,60.6,151.3,75.63,42.342622,-71.056967
+place-davis,Davis,Somerville,Red Line,Davis Square,0.06,False,93.9,55.4,149.3,76.8,42.39674,-71.121815
+place-alsgr,Allston Street,Boston,Green Line B,Commonwealth Ave at Kelton St,0.11,True,99.3,49.4,148.7,97.15,42.348701,-71.137955
+place-brkhl,Brookline Hills,Brookline,Green Line D,Tappan St at Brookline Hills MBTA,0.01,False,96.5,51.7,148.2,97.48,42.331316,-71.126683
+place-bcnwa,Washington Square,Brookline,Green Line C,Washington Sq,0.07,False,97.0,50.8,147.8,91.73,42.339394,-71.13533
+place-wrnst,Warren Street,Boston,Green Line B,Commonwealth Ave at Kelton St,0.02,False,95.5,49.0,144.5,98.45,42.348343,-71.140457
+place-tapst,Tappan Street,Brookline,Green Line C,Beacon St at Tappan St,0.02,False,92.3,49.1,141.4,,42.338459,-71.138702
+place-andrw,Andrew,Boston,Red Line,Andrew T Stop - Dorchester Ave (West),0.03,False,83.1,57.7,140.8,56.1,42.330154,-71.057655
+place-DB-2258,Uphams Corner,Boston,Fairmount Line; Franklin/Foxboro Line,Uphams Corner T Stop - Magnolia St at Dudley St,0.07,False,84.9,52.6,137.5,84.67,42.319125,-71.068627
+place-bcnfd,Beaconsfield,Brookline,Green Line D,Beacon St at Tappan St,0.19,True,87.6,48.1,135.7,93.48,42.335765,-71.140455
+place-denrd,Dean Road,Brookline,Green Line C,Beacon St at Tappan St,0.17,True,87.3,47.3,134.6,,42.337656,-71.142156
+place-welln,Wellington,Medford,Orange Line,Wellington MBTA,0.07,False,86.5,47.9,134.4,33.04,42.40237,-71.077082
+place-wascm,Washington Street,Boston,Green Line B,Commonwealth Ave at Fidelis Way,0.15,True,88.3,45.9,134.2,94.88,42.343864,-71.142853
+place-sbmnl,Stony Brook,Boston,Orange Line,Stony Brook T Stop,0.01,False,95.8,37.7,133.5,91.0,42.317062,-71.104248
+place-mvbcl,Maverick,Boston,Blue Line,Maverick Square - Lewis Mall,0.02,False,75.9,55.2,131.10000000000002,61.98,42.3691186,-71.0395296
+place-mdftf,Medford/Tufts,Medford,Green Line E,Packard Ave at Powderhouse Blvd,0.4,True,80.9,47.6,128.5,88.4,42.407975,-71.117044
+place-engav,Englewood Avenue,Brookline,Green Line C,Beacon St at Tappan St,0.31,True,83.2,45.2,128.4,89.17,42.337104,-71.144852
+place-sthld,Sutherland Road,Boston,Green Line B,Commonwealth Ave at Chiswick Rd,0.3,True,83.1,44.5,127.6,96.35,42.341614,-71.146202
+place-alfcl,Alewife,Cambridge,Red Line,Alewife Station at Russell Field,0.02,False,79.2,48.1,127.30000000000001,54.65,42.39583,-71.141287
+place-chswk,Chiswick Road,Boston,Green Line B,Commonwealth Ave at Chiswick Rd,0.06,False,79.2,42.9,122.1,93.77,42.340805,-71.150711
+place-clmnl,Cleveland Circle,Boston,Green Line C,Cleveland Circle,0.08,False,77.7,43.1,120.80000000000001,77.73,42.336142,-71.149326
+place-rsmnl,Reservoir,Brookline,Green Line D,Cleveland Circle,0.1,False,76.5,44.1,120.6,72.91,42.335088,-71.148758
+place-chill,Chestnut Hill Avenue,Boston,Green Line B,Commonwealth Ave at Chestnut Hill Dr,0.07,False,75.8,39.6,115.4,,42.338169,-71.15316
+place-grnst,Green Street,Boston,Orange Line,Green Street T Stop - Green St at Amory St,0.01,False,84.5,30.8,115.3,91.93,42.310525,-71.107414
+place-jfk,JFK/UMass,Boston,Red Line; Fall River/New Bedford Line; Greenbush Line; Kingston Line,Sydney St at Carson St,0.06,False,66.2,43.5,109.7,56.95,42.320685,-71.052391
+place-DB-2249,Four Corners/Geneva,Boston,Fairmount Line; Franklin/Foxboro Line,Four Corners - 157 Washington St,0.14,True,65.4,43.5,108.9,,42.305037,-71.076833
+place-aport,Airport,Boston,Blue Line,Airport T Stop - Bremen St at Brooks St,0.1,False,58.2,49.2,107.4,49.09,42.374262,-71.030395
+place-sougr,South Street,Boston,Green Line B,Commonwealth Ave at Chestnut Hill Dr,0.18,True,69.3,37.6,106.9,,42.3396,-71.157661
+place-chels,Chelsea,Chelsea,Newburyport/Rockport Line,Chelsea Station,0.09,False,55.5,49.2,104.7,80.25,42.397024,-71.041314
+place-shmnl,Savin Hill,Boston,Red Line,Savin Hill T Stop - S Sydney St at Bay St,0.06,False,56.3,37.9,94.19999999999999,92.54,42.31129,-71.053331
+place-lake,Boston College,Boston,Green Line B,Boston College T,0.02,False,61.3,32.6,93.9,90.24,42.340081,-71.166769
+place-forhl,Forest Hills,Boston,Orange Line; Franklin/Foxboro Line; Needham Line; Providence/Stoughton Line,Forest Hills,0.02,False,64.3,28.6,92.9,33.15,42.300713,-71.113943
+place-DB-2240,Talbot Avenue,Boston,Fairmount Line; Franklin/Foxboro Line,Talbot Ave T Station,0.01,False,55.1,35.4,90.5,,42.292246,-71.07814
+place-chhil,Chestnut Hill,Newton,Green Line D,Reservoir Rd at Beacon St,0.48,True,63.9,26.2,90.1,89.9,42.326753,-71.164699
+place-wimnl,Wood Island,Boston,Blue Line,Wood Island T Stop - Vienna St at Bennington St,0.08,False,44.4,42.4,86.8,84.48,42.3796403,-71.0228654
+place-FR-0064,Belmont,Belmont,Fitchburg Line,Concord Ave at Spinelli Place,1.2,True,45.8,40.5,86.3,,42.395896,-71.17619
+place-smmnl,Shawmut,Boston,Red Line,Shawmut T Stop,0.01,False,49.3,31.8,81.1,89.74,42.2931258,-71.065738
+place-DB-2230,Morton Street,Boston,Fairmount Line; Franklin/Foxboro Line,Morton St T,0.04,False,52.0,28.8,80.8,84.25,42.280994,-71.085475
+place-fldcr,Fields Corner,Boston,Red Line,Fields Corner T Stop,0.06,False,48.8,31.7,80.5,78.2,42.300093,-71.061667
+place-NHRML-0055,West Medford,Medford,Lowell Line,West Medford Square (Bower St at Harvard Ave),0.08,False,48.8,31.6,80.4,,42.421776,-71.133342
+place-NB-0064,Roslindale Village,Boston,Needham Line,Roslindale Village - South St,0.13,True,51.9,28.4,80.3,,42.287442,-71.130283
+place-DB-2222,Blue Hill Avenue,Boston,Fairmount Line; Franklin/Foxboro Line,Cummins Highway at Blue Hill Ave T Stop,0.13,True,49.2,27.4,76.6,,42.271466,-71.095782
+place-FR-0074,Waverley,Belmont,Fitchburg Line,Watertown City Hall,1.39,True,38.4,35.2,73.6,,42.3876,-71.190744
+place-asmnl,Ashmont,Boston,Red Line; Mattapan Line,Ashmont T Stop,0.08,False,46.0,26.9,72.9,37.1,42.28452,-71.063777
+place-mlmnl,Malden Center,Malden,Orange Line; Haverhill Line,Malden Center T Station,0.05,False,43.2,29.1,72.30000000000001,55.97,42.426632,-71.07411
+place-matt,Mattapan,Boston,Mattapan Line,Mattapan T Stop,0.06,False,45.2,27.0,72.2,72.55,42.26762,-71.092486
+place-capst,Capen Street,Milton,Mattapan Line,Mattapan T Stop,0.32,True,42.0,27.6,69.6,,42.267563,-71.087338
+place-NB-0072,Bellevue,Boston,Needham Line,Bellevue T Stop,0.05,False,43.4,26.0,69.4,,42.286588,-71.145557
+place-cedgr,Cedar Grove,Boston,Mattapan Line,Cedar Grove T Stop,0.01,False,43.4,23.3,66.7,,42.279629,-71.060394
+place-valrd,Valley Road,Milton,Mattapan Line,Central Ave at River St,0.45,True,41.9,22.8,64.7,,42.268347,-71.081343
+place-cenav,Central Avenue,Milton,Mattapan Line,Central Ave at River St,0.06,False,41.6,20.6,62.2,95.88,42.270027,-71.073444
+place-newto,Newton Centre,Newton,Green Line D,Union St at Herrick Rd,0.07,False,41.8,20.0,61.8,94.78,42.329443,-71.192414
+place-NB-0076,Highland,Boston,Needham Line,Centre St at W. Roxbury Post Office,0.1,False,38.1,22.7,60.8,,42.284969,-71.153937
+place-butlr,Butler,Boston,Mattapan Line,Butler T Stop,0.02,False,40.7,20.0,60.7,,42.272429,-71.062519
+place-WML-0081,Newtonville,Newton,Framingham/Worcester Line,Washington St at Walnut St,0.12,True,32.2,27.7,59.900000000000006,,42.351702,-71.205408
+place-miltt,Milton,Milton,Mattapan Line,Butler T Stop,0.27,True,40.3,19.2,59.5,84.51,42.270349,-71.067266
+place-ogmnl,Oak Grove,Malden,Orange Line; Haverhill Line,Malden Center T Station,0.71,True,31.1,24.0,55.1,60.78,42.43668,-71.071097
+place-NB-0080,West Roxbury,Boston,Needham Line,Centre St at Parkway YMCA,0.17,True,33.1,19.6,52.7,,42.281358,-71.160065
+place-NEC-2203,Hyde Park,Boston,Franklin/Foxboro Line; Providence/Stoughton Line,Cleary Sq,0.07,False,36.3,13.9,50.199999999999996,85.13,42.25503,-71.125526
+place-newtn,Newton Highlands,Newton,Green Line D,Newton Highlands T,0.05,False,31.4,15.7,47.099999999999994,73.36,42.322381,-71.205509
+place-DB-2205,Fairmount,Boston,Fairmount Line; Franklin/Foxboro Line,Truman Parkway at Fairmount Ave,0.1,False,33.1,13.4,46.5,68.45,42.253638,-71.11927
+place-WML-0091,West Newton,Newton,Framingham/Worcester Line,West Newton,0.25,True,21.2,22.8,44.0,,42.347878,-71.230528
+place-eliot,Eliot,Newton,Green Line D,Newton Highlands T,0.57,True,27.0,13.4,40.4,89.6,42.319045,-71.216684
+place-waban,Waban,Newton,Green Line D,Beacon at Walnut,1.26,True,24.7,15.6,40.3,84.05,42.325845,-71.230609
+place-NHRML-0073,Wedgemere,Winchester,Lowell Line,Steve Miller Dr at Winthrop St (Medford High),1.36,True,20.3,19.2,39.5,,42.444948,-71.140169
+place-woodl,Woodland,Newton,Green Line D,Auburndale,1.07,True,21.8,16.9,38.7,79.49,42.332902,-71.243362
+place-nqncy,North Quincy,Quincy,Red Line,Pope John Paul II Park - Neponset Trail at Hallet St,0.9,True,20.3,16.3,36.6,76.53,42.275275,-71.029583
+place-orhte,Orient Heights,Boston,Blue Line,Orient Heights T Stop - Bennington St at Saratoga St,0.07,False,15.6,20.4,36.0,67.8,42.386867,-71.004736
+place-NB-0137,Needham Heights,Needham,Needham Line,Upper Falls Greenway Pettee Square,1.35,True,16.1,19.3,35.400000000000006,,42.293444,-71.236027
+place-river,Riverside,Newton,Green Line D,Auburndale,0.78,True,16.6,18.4,35.0,52.77,42.337352,-71.252685
+place-WML-0102,Auburndale,Newton,Framingham/Worcester Line,Auburndale,0.2,True,13.9,19.5,33.4,,42.345833,-71.250373
+place-NHRML-0078,Winchester Center,Winchester,Lowell Line,Steve Miller Dr at Winthrop St (Medford High),1.69,True,15.8,17.0,32.8,,42.451088,-71.13783
+place-DB-0095,Readville,Boston,Fairmount Line; Franklin/Foxboro Line; Providence/Stoughton Line,Truman Parkway at Fairmount Ave,1.23,True,20.9,11.6,32.5,66.53,42.238405,-71.133246
+place-WR-0062,Wyoming Hill,Melrose,Haverhill Line,Maplewood Square,1.72,True,18.1,14.1,32.2,,42.451731,-71.069379
+place-FR-0098,Waltham,Waltham,Fitchburg Line,West Newton,1.77,True,14.8,16.9,31.7,43.14,42.374296,-71.235615
+place-WR-0067,Melrose/Cedar Park,Melrose,Haverhill Line,Maplewood Square,2.11,True,14.3,15.1,29.4,,42.458768,-71.069789
+place-sdmnl,Suffolk Downs,Boston,Blue Line,Orient Heights T Stop - Bennington St at Saratoga St,0.53,True,12.6,16.7,29.299999999999997,91.52,42.3905007,-70.9971226
+place-wlsta,Wollaston,Quincy,Red Line,Pope John Paul II Park - Neponset Trail at Hallet St,1.61,True,16.1,12.9,29.0,83.84,42.2665139,-71.0203369
+place-NB-0109,Hersey,Needham,Needham Line,Upper Falls Greenway Pettee Square,2.33,True,16.4,11.6,28.0,,42.275648,-71.215528
+place-NB-0127,Needham Center,Needham,Needham Line,Upper Falls Greenway Pettee Square,2.15,True,11.7,15.4,27.1,,42.280775,-71.237686
+place-ER-0168,Salem,Salem,Newburyport/Rockport Line,Salem MBTA - Lower Level,0.07,False,14.8,12.2,27.0,59.0,42.524792,-70.895876
+place-FR-0115,Brandeis/Roberts,Waltham,Fitchburg Line,Auburndale,1.14,True,10.2,15.5,25.7,,42.361898,-71.260065
+place-bmmnl,Beachmont,Revere,Blue Line,Beachmont Square at Suffolk Downs,0.04,False,11.7,14.0,25.7,78.46,42.3975423,-70.9923194
+place-WML-0125,Wellesley Farms,Wellesley,Framingham/Worcester Line,Auburndale,2.1,True,9.6,15.3,24.9,,42.323608,-71.272288
+place-WML-0135,Wellesley Hills,Wellesley,Framingham/Worcester Line,Upper Falls Greenway Pettee Square,2.91,True,9.4,15.0,24.4,,42.31037,-71.277044
+place-NHRML-0254,Lowell,Lowell,Lowell Line,Mill St. at Minuteman Bikeway,16.97,True,9.6,14.1,23.7,44.84,42.63535,-71.314543
+place-ER-0183,Beverly,Beverly,Newburyport/Rockport Line,Salem Willows Park,1.17,True,15.4,7.9,23.3,63.8,42.547276,-70.885432
+place-WR-0075,Melrose Highlands,Melrose,Haverhill Line,Maplewood Square,2.72,True,9.0,14.3,23.3,,42.469464,-71.068297
+place-rbmnl,Revere Beach,Revere,Blue Line,Orr Sq (Shirley Ave),0.05,False,11.2,11.2,22.4,89.09,42.4078425,-70.9925332
+place-qnctr,Quincy Center,Quincy,Red Line; Fall River/New Bedford Line; Greenbush Line; Kingston Line,Pope John Paul II Park - Neponset Trail at Hallet St,2.84,True,13.4,8.9,22.3,64.82,42.251809,-71.005409
+place-wondl,Wonderland,Revere,Blue Line,Revere Beach - Markey Footbridge,0.11,True,10.7,10.9,21.6,44.19,42.41342,-70.991648
+place-FB-0109,Endicott,Dedham,Franklin/Foxboro Line,Cleary Sq,2.34,True,12.5,9.1,21.6,,42.233249,-71.158647
+place-WML-0199,West Natick,Natick,Framingham/Worcester Line,Auburndale,8.63,True,10.6,10.4,21.0,,42.283064,-71.391797
+place-FRS-0109,Fall River Depot,Fall River,Fall River/New Bedford Line,Truman Parkway at Fairmount Ave,37.2,True,13.4,7.6,21.0,,41.713982,-71.154182
+place-NB-0120,Needham Junction,Needham,Needham Line,Upper Falls Greenway Pettee Square,2.61,True,9.6,11.3,20.9,,42.273187,-71.235559
+place-GRB-0118,Weymouth Landing/East Braintree,Weymouth,Greenbush Line,Pope John Paul II Park - Neponset Trail at Hallet St,5.67,True,9.7,11.1,20.799999999999997,,42.221503,-70.968152
+place-GRB-0183,Nantasket Junction,Hingham,Greenbush Line,Pope John Paul II Park - Neponset Trail at Hallet St,9.38,True,2.8,17.8,20.6,,42.244959,-70.869205
+place-qamnl,Quincy Adams,Quincy,Red Line,Pope John Paul II Park - Neponset Trail at Hallet St,3.77,True,13.4,6.7,20.1,57.63,42.233391,-71.007153
+place-ER-0128,Swampscott,Swampscott,Newburyport/Rockport Line,Vinnin Square,1.37,True,10.0,9.4,19.4,56.8,42.473743,-70.922537
+place-NBM-0546,New Bedford,New Bedford,Fall River/New Bedford Line,Truman Parkway at Fairmount Ave,43.16,True,9.6,9.7,19.299999999999997,,41.643703,-70.9252
+place-WML-0147,Wellesley Square,Wellesley,Framingham/Worcester Line,Upper Falls Greenway Pettee Square,3.87,True,6.6,11.9,18.5,,42.297526,-71.294173
+place-WML-0177,Natick Center,Natick,Framingham/Worcester Line,Auburndale,6.66,True,6.6,11.3,17.9,,42.285719,-71.347133
+place-WR-0085,Greenwood,Wakefield,Haverhill Line,Maplewood Square,3.58,True,5.0,12.2,17.2,,42.483005,-71.067247
+place-WML-0442,Worcester,Worcester,Framingham/Worcester Line,Auburndale,28.67,True,12.1,5.0,17.1,50.41,42.261291,-71.794927
+place-GRB-0199,Cohasset,Cohasset,Greenbush Line,Pope John Paul II Park - Neponset Trail at Hallet St,10.97,True,2.5,14.3,16.8,,42.24421,-70.837529
+place-GRB-0162,West Hingham,Hingham,Greenbush Line,Pope John Paul II Park - Neponset Trail at Hallet St,7.95,True,2.5,13.7,16.2,,42.235838,-70.902708
+place-GB-0198,Montserrat,Beverly,Newburyport/Rockport Line,Salem Willows Park,1.9,True,11.0,5.1,16.1,,42.562171,-70.869254
+place-WR-0099,Wakefield,Wakefield,Haverhill Line,Carr Park,4.78,True,5.1,10.3,15.4,,42.502126,-71.075566
+place-NEC-2173,Route 128,Westwood,Providence/Stoughton Line,Truman Parkway at Fairmount Ave,3.25,True,10.7,4.6,15.299999999999999,37.69,42.210308,-71.147134
+place-GRB-0146,East Weymouth,Weymouth,Greenbush Line,Pope John Paul II Park - Neponset Trail at Hallet St,7.64,True,5.8,9.4,15.2,,42.2191,-70.9214
+place-FB-0118,Dedham Corporate Center,Dedham,Franklin/Foxboro Line,Cleary Sq,3.23,True,8.3,6.8,15.100000000000001,,42.227079,-71.174254
+place-ER-0117,Lynn Interim,Lynn,Newburyport/Rockport Line,Vinnin Square,2.45,True,7.9,7.2,15.100000000000001,77.59,42.4652901,-70.9404344
+place-WML-0214,Framingham,Framingham,Framingham/Worcester Line,Auburndale,10.13,True,7.2,7.4,14.600000000000001,53.03,42.276108,-71.420055
+place-PB-0158,South Weymouth,Weymouth,Kingston Line,Pope John Paul II Park - Neponset Trail at Hallet St,9.84,True,10.4,4.0,14.4,,42.155025,-70.953302
+place-FR-0132,Kendal Green,Weston,Fitchburg Line,Auburndale,2.77,True,2.9,10.7,13.6,,42.37897,-71.282411
+place-ER-0208,North Beverly,Beverly,Newburyport/Rockport Line,Salem Willows Park,3.46,True,7.4,5.9,13.3,,42.583779,-70.883851
+place-FR-0361,Ayer,Ayer,Fitchburg Line,Auburndale,22.7,True,7.4,5.3,12.7,,42.559074,-71.588476
+place-ER-0362,Newburyport,Newburyport,Newburyport/Rockport Line,Salem Willows Park,18.17,True,4.6,7.6,12.2,,42.797837,-70.87797
+place-WML-0252,Ashland,Ashland,Framingham/Worcester Line,Auburndale,13.41,True,2.9,8.1,11.0,,42.26149,-71.482161
+place-FR-0253,South Acton,Acton,Fitchburg Line,Auburndale,13.25,True,3.9,6.8,10.7,,42.460375,-71.457744
+place-brntn,Braintree,Braintree,Red Line; Fall River/New Bedford Line; Greenbush Line; Kingston Line,Pope John Paul II Park - Neponset Trail at Hallet St,5.47,True,6.9,2.6,9.5,36.83,42.2078543,-71.0011385
+place-WR-0120,Reading,Reading,Haverhill Line,Carr Park,6.1,True,2.7,6.6,9.3,,42.52221,-71.108294
+place-NBM-0523,Church Street,New Bedford,Fall River/New Bedford Line,Truman Parkway at Fairmount Ave,40.94,True,7.9,0.9,8.8,,41.674308,-70.939322
+place-WR-0264,Lawrence,Lawrence,Haverhill Line,North St at Liberty Hill Ave,17.26,True,4.8,3.7,8.5,43.41,42.701806,-71.15198
+place-FB-0125,Islington,Westwood,Franklin/Foxboro Line,Cleary Sq,3.87,True,5.5,2.8,8.3,,42.22105,-71.183961
+place-PB-0194,Abington,Abington,Kingston Line,Butler T Stop,13.18,True,4.2,3.9,8.1,,42.107156,-70.934405
+place-FR-0219,West Concord,Concord,Fitchburg Line,Auburndale,10.57,True,0.0,7.5,7.5,,42.457043,-71.392892
+place-FR-0201,Concord,Concord,Fitchburg Line,Auburndale,9.37,True,0.0,7.4,7.4,,42.456565,-71.357677
+place-FR-0394,Shirley,Shirley,Fitchburg Line,Auburndale,24.57,True,5.2,2.0,7.2,,42.545089,-71.648004
+place-FR-0494,Fitchburg,Fitchburg,Fitchburg Line,Auburndale,32.14,True,3.6,3.5,7.1,,42.58072,-71.792611
+place-FB-0143,Norwood Depot,Norwood,Franklin/Foxboro Line,Cleary Sq,5.49,True,4.7,2.2,6.9,,42.196857,-71.196688
+place-WR-0329,Haverhill,Haverhill,Haverhill Line,North St at Liberty Hill Ave,19.15,True,4.9,1.9,6.800000000000001,,42.773474,-71.086237
+place-WR-0325,Bradford,Haverhill,Haverhill Line,North St at Liberty Hill Ave,18.81,True,4.4,2.4,6.800000000000001,,42.766912,-71.088411
+place-WML-0274,Southborough,Southborough,Framingham/Worcester Line,Auburndale,15.23,True,0.6,6.2,6.8,,42.267024,-71.524371
+place-FR-0147,Silver Hill,Weston,Fitchburg Line,Auburndale,4.31,True,1.7,5.1,6.8,,42.395625,-71.302357
+place-FR-3338,Wachusett,Fitchburg,Fitchburg Line,Auburndale,33.82,True,2.2,4.4,6.6000000000000005,,42.553477,-71.848488
+place-NHRML-0218,North Billerica,Billerica,Lowell Line,Mill St. at Minuteman Bikeway,13.6,True,2.0,4.5,6.5,33.41,42.593248,-71.280995
+place-FB-0303,Forge Park/495,Franklin,Franklin/Foxboro Line,Upper Falls Greenway Pettee Square,18.84,True,3.4,2.9,6.3,,42.089941,-71.43902
+place-ER-0227,Hamilton/Wenham,Hamilton,Newburyport/Rockport Line,Salem Willows Park,5.15,True,3.5,2.7,6.2,,42.609212,-70.874801
+place-FB-0148,Norwood Central,Norwood,Franklin/Foxboro Line,Cleary Sq,6.01,True,3.9,2.3,6.199999999999999,,42.188775,-71.199665
+place-FR-0451,North Leominster,Leominster,Fitchburg Line,Auburndale,28.37,True,2.4,3.3,5.699999999999999,,42.539017,-71.739186
+place-MM-0219,Campello,Brockton,Fall River/New Bedford Line,Truman Parkway at Fairmount Ave,14.31,True,5.0,0.4,5.4,,42.060951,-71.011004
+place-GRB-0233,North Scituate,Scituate,Greenbush Line,Pope John Paul II Park - Neponset Trail at Hallet St,13.84,True,0.0,5.4,5.4,,42.219528,-70.788602
+place-GB-0296,West Gloucester,Gloucester,Newburyport/Rockport Line,Salem Willows Park,9.96,True,3.4,1.2,4.6,,42.611933,-70.705417
+place-NHRML-0152,Wilmington,Wilmington,Lowell Line,Steve Miller Dr at Winthrop St (Medford High),8.54,True,3.0,1.2,4.2,,42.546624,-71.174334
+place-KB-0351,Kingston,Kingston,Kingston Line,Pope John Paul II Park - Neponset Trail at Hallet St,26.69,True,3.1,1.0,4.1,,41.97762,-70.721709
+place-PB-0212,Whitman,Whitman,Kingston Line,Butler T Stop,14.93,True,3.0,0.9,3.9,,42.082749,-70.923411
+place-MM-0200,Brockton,Brockton,Fall River/New Bedford Line,Truman Parkway at Fairmount Ave,12.7,True,2.9,1.0,3.9,53.9,42.084659,-71.016534
+place-NEC-2040,Mansfield,Mansfield,Providence/Stoughton Line,Truman Parkway at Fairmount Ave,16.02,True,0.4,3.3,3.6999999999999997,30.91,42.032787,-71.219917
+place-NHRML-0127,Anderson/Woburn,Woburn,Lowell Line,Steve Miller Dr at Winthrop St (Medford High),6.21,True,0.8,2.6,3.4000000000000004,,42.516987,-71.144475
+place-FB-0275,Franklin,Franklin,Franklin/Foxboro Line,Spring St at Powell St,17.96,True,1.9,1.5,3.4,,42.083238,-71.396102
+place-GB-0316,Gloucester,Gloucester,Newburyport/Rockport Line,Salem Willows Park,11.76,True,2.1,1.2,3.3,,42.616799,-70.668345
+place-MM-0186,Montello,Brockton,Fall River/New Bedford Line,Truman Parkway at Fairmount Ave,11.21,True,2.0,1.2,3.2,,42.106555,-71.022001
+place-FRS-0054,Freetown,Freetown,Fall River/New Bedford Line,Truman Parkway at Fairmount Ave,33.06,True,2.6,0.0,2.6,,41.773672,-71.090733
+place-NEC-2108,Sharon,Sharon,Providence/Stoughton Line,Truman Parkway at Fairmount Ave,9.45,True,2.5,0.0,2.5,,42.124553,-71.184468
+place-NBM-0374,East Taunton,Taunton,Fall River/New Bedford Line,Truman Parkway at Fairmount Ave,26.67,True,2.4,0.1,2.5,47.68,41.868197,-71.061694
+place-NEC-2139,Canton Junction,Canton,Providence/Stoughton Line,Truman Parkway at Fairmount Ave,6.41,True,1.2,1.2,2.4,34.74,42.163204,-71.15376
+place-FB-0166,Windsor Gardens,Norwood,Franklin/Foxboro Line,Cleary Sq,7.54,True,2.1,0.2,2.3000000000000003,,42.172127,-71.219366
+place-WR-0163,North Wilmington,Wilmington,Haverhill Line,Carr Park,10.02,True,1.2,1.1,2.3,,42.571073,-71.160939
+place-FB-0191,Walpole,Walpole,Franklin/Foxboro Line,Cleary Sq,10.23,True,2.1,0.0,2.1,,42.145477,-71.25779
+place-MM-0150,Holbrook/Randolph,Randolph,Fall River/New Bedford Line,Truman Parkway at Fairmount Ave,8.1,True,1.0,1.0,2.0,,42.156343,-71.027371
+place-GRB-0276,Greenbush,Scituate,Greenbush Line,Pope John Paul II Park - Neponset Trail at Hallet St,16.87,True,0.5,1.5,2.0,,42.178776,-70.746641
+place-WML-0340,Westborough,Westborough,Framingham/Worcester Line,Auburndale,21.16,True,1.0,0.8,1.8,,42.269644,-71.647076
+place-SB-0156,Canton Center,Canton,Providence/Stoughton Line,Truman Parkway at Fairmount Ave,6.72,True,1.3,0.5,1.8,,42.157095,-71.14628
+place-WR-0228,Andover,Andover,Haverhill Line,North St at Liberty Hill Ave,15.05,True,1.7,0.0,1.7,,42.658336,-71.144502
+place-MM-0277,Bridgewater,Bridgewater,Fall River/New Bedford Line,Truman Parkway at Fairmount Ave,20.06,True,1.6,0.0,1.6,45.52,41.984916,-70.96537
+place-FR-0167,Lincoln,Lincoln,Fitchburg Line,Auburndale,6.03,True,0.8,0.8,1.6,,42.413641,-71.325512
+place-GB-0229,Beverly Farms,Beverly,Newburyport/Rockport Line,Salem Willows Park,3.53,True,1.3,0.3,1.6,,42.561651,-70.811405
+place-WML-0364,Grafton,Grafton,Framingham/Worcester Line,Auburndale,23.49,True,1.0,0.5,1.5,,42.2466,-71.685325
+place-SB-0189,Stoughton,Stoughton,Providence/Stoughton Line,Truman Parkway at Fairmount Ave,8.88,True,0.5,0.4,0.9,41.58,42.124084,-71.103627
+place-NEC-1969,Attleboro,Attleboro,Providence/Stoughton Line,Truman Parkway at Fairmount Ave,23.15,True,0.0,0.8,0.8,40.58,41.940739,-71.285094
+place-GB-0353,Rockport,Rockport,Newburyport/Rockport Line,Salem Willows Park,14.94,True,0.3,0.4,0.7,,42.655491,-70.627055
+place-FR-0301,Littleton/Route 495,Littleton,Fitchburg Line,Auburndale,17.59,True,0.3,0.3,0.6,,42.519236,-71.502643
+place-WR-0205,Ballardvale,Andover,Haverhill Line,Carr Park,13.73,True,0.6,0.0,0.6,,42.627356,-71.159962
+place-GB-0254,Manchester,Manchester-by-the-Sea,Newburyport/Rockport Line,Salem Willows Park,5.78,True,0.4,0.0,0.4,,42.573687,-70.77009
+place-NEC-1919,South Attleboro,Attleboro,Providence/Stoughton Line,Truman Parkway at Fairmount Ave,27.31,True,0.3,0.0,0.3,,41.897943,-71.354621
+place-PB-0245,Hanson,Hanson,Kingston Line,Butler T Stop,18.3,True,0.0,0.2,0.2,,42.043967,-70.882438
+place-ER-0276,Ipswich,Ipswich,Newburyport/Rockport Line,Salem Willows Park,9.93,True,0.0,0.1,0.1,,42.676921,-70.840589
+place-FB-0230,Norfolk,Norfolk,Franklin/Foxboro Line,Spring St at Powell St,13.64,True,0.0,0.0,0.0,,42.120694,-71.325217
+place-MBS-0350,Middleborough,Middleborough,Fall River/New Bedford Line,Truman Parkway at Fairmount Ave,27.13,True,0.0,0.0,0.0,,41.887,-70.923209
+place-PB-0281,Halifax,Halifax,Kingston Line,Pope John Paul II Park - Neponset Trail at Hallet St,21.55,True,0.0,0.0,0.0,,42.014739,-70.824263
+place-ER-0312,Rowley,Rowley,Newburyport/Rockport Line,Salem Willows Park,13.28,True,0.0,0.0,0.0,,42.726845,-70.859034

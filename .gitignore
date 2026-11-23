@@ -8,3 +8,10 @@ Road Inventory (MassDOT Roads)/
 # Jupyter / Office temp files
 .ipynb_checkpoints/
 ~$*.xlsx
+
+# Internal reference files (original MBTA typology sheet and its readme): kept local, never pushed
+Not on GitHub/
+
+# Bluebikes/typology analysis (local only) and Windows folder settings
+11.19 Station Typologies + Bikeshare the T/
+desktop.ini
